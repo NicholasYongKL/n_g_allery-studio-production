@@ -94,6 +94,14 @@
   .service-card p { font-size: 0.85rem; color: var(--ink-light); line-height: 1.8; margin-bottom: 2rem; position: relative; z-index: 1; }
   .service-link { font-size: 0.7rem; letter-spacing: 0.15em; text-transform: uppercase; color: var(--gold); text-decoration: none; display: inline-flex; align-items: center; gap: 0.5rem; transition: gap 0.3s; position: relative; z-index: 1; }
   .service-link:hover { gap: 1rem; }
+  .services-split { display: grid; grid-template-columns: 340px 1fr; gap: 4rem; align-items: start; }
+  .services-video video { width: 100%; aspect-ratio: 9/16; object-fit: cover; background: #000; display: block; }
+  .services-content .services-header { margin-bottom: 3rem; }
+  .services-content .services-grid { grid-template-columns: 1fr; }
+  .services-content .service-card { border-right: none; border-bottom: 1px solid var(--cream-dark); padding: 2rem 2.5rem; }
+  .services-content .service-card:last-child { border-bottom: none; }
+  .services-content .service-card p { margin-bottom: 0; }
+  .services-content .service-num { font-size: 3rem; margin-bottom: 1rem; }
 
   /* PORTFOLIO — clean uniform 2x2 grid */
   .portfolio { background: var(--off-white); padding: 8rem 0; }
@@ -351,6 +359,8 @@
     .hero { padding: 0 2rem 5rem; }
 
     .services-grid { grid-template-columns: 1fr; }
+    .services-split { grid-template-columns: 1fr; gap: 2.5rem; }
+    .services-video { max-width: 320px; margin: 0 auto; width: 100%; }
     .portfolio-grid { grid-template-columns: 1fr 1fr; padding: 0 1rem; }
     .process-steps { grid-template-columns: 1fr 1fr; }
     .nav-links { display: none; }
@@ -559,31 +569,34 @@
 
 <!-- PORTFOLIO — uniform 2x2 grid -->
 <section class="services" id="services">
-  <div class="services-header">
-    <div>
-      <div class="section-tag">What We Do</div>
-      <h2 class="section-title">Our <em>craft</em></h2>
+  <div class="services-split">
+    <div class="services-video reveal">
+      <video src="nGallery_Intro.mp4" controls playsinline preload="metadata"></video>
     </div>
-    <a href="#contact" class="btn-ghost-dark">All Services</a>
-  </div>
-  <div class="services-grid reveal">
-    <div class="service-card">
-      <span class="service-num">01</span>
-      <h3>Film &amp;<br>Videography</h3>
-      <p>Cinematic brand films, corporate documentaries, and commercial campaigns that hold attention and shift perception.</p>
-      <a href="#" class="service-link">Explore &#x2192;</a>
-    </div>
-    <div class="service-card">
-      <span class="service-num">02</span>
-      <h3>Photography &amp;<br>Editorial</h3>
-      <p>Product, portrait, and editorial photography with intentional composition, lighting design, and art direction built in.</p>
-      <a href="#" class="service-link">Explore &#x2192;</a>
-    </div>
-    <div class="service-card">
-      <span class="service-num">03</span>
-      <h3>Post-Production &amp;<br>Color</h3>
-      <p>Full-service post: color grading, sound design, motion graphics, and edit — delivered to broadcast and streaming standards.</p>
-      <a href="#" class="service-link">Explore &#x2192;</a>
+    <div class="services-content">
+      <div class="services-header">
+        <div>
+          <div class="section-tag">What We Do</div>
+          <h2 class="section-title">Our <em>craft</em></h2>
+        </div>
+      </div>
+      <div class="services-grid reveal">
+        <div class="service-card">
+          <span class="service-num">01</span>
+          <h3>Film &amp;<br>Videography</h3>
+          <p>Cinematic brand films, corporate documentaries, and commercial campaigns that hold attention and shift perception.</p>
+        </div>
+        <div class="service-card">
+          <span class="service-num">02</span>
+          <h3>Photography &amp;<br>Editorial</h3>
+          <p>Product, portrait, and editorial photography with intentional composition, lighting design, and art direction built in.</p>
+        </div>
+        <div class="service-card">
+          <span class="service-num">03</span>
+          <h3>Post-Production &amp;<br>Color</h3>
+          <p>Full-service post: color grading, sound design, motion graphics, and edit — delivered to broadcast and streaming standards.</p>
+        </div>
+      </div>
     </div>
   </div>
 </section>
